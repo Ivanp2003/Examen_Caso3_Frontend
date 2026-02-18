@@ -4,8 +4,8 @@ import { authService } from '../services/authService';
 
 const Login = () => {
   const [formulario, setFormulario] = useState({
-    email: 'admin@sistema.com',
-    password: 'admin123'
+    email: '',
+    password: ''
   });
   const [cargando, setCargando] = useState(false);
   const [error, setError] = useState('');
@@ -27,6 +27,11 @@ const Login = () => {
       const respuesta = await authService.login(formulario.email, formulario.password);
       
       if (respuesta.token) {
+        // Limpiar campos del formulario al iniciar sesión exitosamente
+        setFormulario({
+          email: '',
+          password: ''
+        });
         navigate('/dashboard');
       } else {
         setError('No se pudo iniciar sesión');
@@ -105,13 +110,13 @@ const styles = {
     textAlign: 'center',
     color: '#2563eb',
     marginBottom: '10px',
-    fontSize: '24px'
+    fontSize: 'clamp(20px, 5vw, 24px)'
   },
   subtitulo: {
     textAlign: 'center',
     color: '#333',
     marginBottom: '30px',
-    fontSize: '18px'
+    fontSize: 'clamp(16px, 4vw, 18px)'
   },
   formulario: {
     display: 'flex',
@@ -125,23 +130,28 @@ const styles = {
   },
   etiqueta: {
     fontWeight: 'bold',
-    color: '#333'
+    color: '#333',
+    fontSize: 'clamp(14px, 3vw, 16px)'
   },
   input: {
-    padding: '12px',
+    padding: 'clamp(10px, 3vw, 12px)',
     border: '1px solid #ddd',
     borderRadius: '5px',
-    fontSize: '16px'
+    fontSize: 'clamp(14px, 3vw, 16px)',
+    width: '100%',
+    boxSizing: 'border-box'
   },
   boton: {
     backgroundColor: '#2563eb',
     color: 'white',
-    padding: '12px',
+    padding: 'clamp(10px, 3vw, 12px)',
     border: 'none',
     borderRadius: '5px',
-    fontSize: '16px',
+    fontSize: 'clamp(14px, 3vw, 16px)',
     cursor: 'pointer',
-    fontWeight: 'bold'
+    fontWeight: 'bold',
+    width: '100%',
+    boxSizing: 'border-box'
   },
   error: {
     color: '#dc2626',
@@ -149,7 +159,7 @@ const styles = {
     padding: '10px',
     borderRadius: '5px',
     textAlign: 'center',
-    fontSize: '14px'
+    fontSize: 'clamp(12px, 3vw, 14px)'
   }
 };
 

@@ -129,87 +129,90 @@ const styles = {
   contenedor: {
     maxWidth: '1200px',
     margin: '0 auto',
-    padding: '40px 20px'
+    padding: 'clamp(20px, 5vw, 40px)'
   },
   encabezado: {
     textAlign: 'center',
-    marginBottom: '50px'
+    marginBottom: 'clamp(30px, 8vw, 50px)'
   },
   titulo: {
     color: '#2563eb',
-    fontSize: '36px',
+    fontSize: 'clamp(28px, 6vw, 36px)',
     marginBottom: '10px'
   },
   bienvenida: {
-    fontSize: '18px',
+    fontSize: 'clamp(16px, 4vw, 18px)',
     color: '#666'
   },
   tarjetasContenedor: {
     display: 'grid',
-    gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))',
-    gap: '30px',
-    marginBottom: '50px'
+    gridTemplateColumns: 'repeat(auto-fit, minmax(250px, 1fr))',
+    gap: 'clamp(20px, 5vw, 30px)',
+    marginBottom: 'clamp(30px, 8vw, 50px)'
   },
   tarjetaEnlace: {
     textDecoration: 'none',
     color: 'inherit'
   },
   tarjeta: {
-    padding: '30px',
+    padding: 'clamp(20px, 5vw, 30px)',
     borderRadius: '10px',
     color: 'white',
     boxShadow: '0 4px 6px rgba(0, 0, 0, 0.1)',
     transition: 'transform 0.3s, box-shadow 0.3s',
     cursor: 'pointer',
     position: 'relative',
-    overflow: 'hidden'
+    overflow: 'hidden',
+    minHeight: '150px'
   },
   tarjetaTitulo: {
-    fontSize: '24px',
+    fontSize: 'clamp(20px, 5vw, 24px)',
     marginBottom: '10px',
     margin: 0
   },
   tarjetaDescripcion: {
-    fontSize: '16px',
+    fontSize: 'clamp(14px, 3vw, 16px)',
     opacity: 0.9,
     marginBottom: '20px',
     margin: 0
   },
   tarjetaIcono: {
-    fontSize: '24px',
+    fontSize: 'clamp(20px, 4vw, 24px)',
     position: 'absolute',
     bottom: '20px',
     right: '20px'
   },
   estadisticas: {
-    marginTop: '50px'
+    marginTop: 'clamp(30px, 8vw, 50px)'
   },
   estadisticasTitulo: {
     color: '#333',
-    fontSize: '24px',
-    marginBottom: '30px',
+    fontSize: 'clamp(20px, 5vw, 24px)',
+    marginBottom: 'clamp(20px, 5vw, 30px)',
     textAlign: 'center'
   },
   estadisticasGrid: {
     display: 'grid',
-    gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))',
-    gap: '20px'
+    gridTemplateColumns: 'repeat(auto-fit, minmax(150px, 1fr))',
+    gap: 'clamp(15px, 4vw, 20px)'
   },
   estadisticaCard: {
     backgroundColor: 'white',
-    padding: '30px',
+    padding: 'clamp(20px, 5vw, 30px)',
     borderRadius: '10px',
     boxShadow: '0 2px 4px rgba(0, 0, 0, 0.1)',
-    textAlign: 'center'
+    textAlign: 'center',
+    minHeight: '120px'
   },
   estadisticaNumero: {
-    fontSize: '36px',
+    fontSize: 'clamp(28px, 6vw, 36px)',
     color: '#2563eb',
     margin: '0 0 10px 0'
   },
   estadisticaTexto: {
     color: '#666',
-    margin: 0
+    margin: 0,
+    fontSize: 'clamp(14px, 3vw, 16px)'
   }
 };
 

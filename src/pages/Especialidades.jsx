@@ -230,27 +230,30 @@ const styles = {
   contenedor: {
     maxWidth: '1200px',
     margin: '0 auto',
-    padding: '20px'
+    padding: 'clamp(15px, 4vw, 20px)'
   },
   encabezado: {
     display: 'flex',
     justifyContent: 'space-between',
     alignItems: 'center',
-    marginBottom: '30px'
+    marginBottom: 'clamp(20px, 5vw, 30px)',
+    flexDirection: 'row',
+    gap: '15px'
   },
   titulo: {
     color: '#2563eb',
-    fontSize: '28px',
+    fontSize: 'clamp(20px, 5vw, 28px)',
     margin: 0
   },
   botonAgregar: {
     backgroundColor: '#2563eb',
     color: 'white',
     border: 'none',
-    padding: '10px 20px',
+    padding: 'clamp(8px, 2vw, 10px) clamp(15px, 3vw, 20px)',
     borderRadius: '5px',
     cursor: 'pointer',
-    fontSize: '16px'
+    fontSize: 'clamp(14px, 3vw, 16px)',
+    whiteSpace: 'nowrap'
   },
   modal: {
     position: 'fixed',
@@ -262,24 +265,28 @@ const styles = {
     display: 'flex',
     alignItems: 'center',
     justifyContent: 'center',
-    zIndex: 1000
+    zIndex: 1000,
+    padding: '20px'
   },
   modalContenido: {
     backgroundColor: 'white',
-    padding: '30px',
+    padding: 'clamp(20px, 5vw, 30px)',
     borderRadius: '10px',
-    width: '90%',
-    maxWidth: '500px'
+    width: '100%',
+    maxWidth: '500px',
+    maxHeight: '90vh',
+    overflowY: 'auto'
   },
   modalTitulo: {
     color: '#2563eb',
-    marginBottom: '20px',
-    marginTop: 0
+    marginBottom: 'clamp(15px, 4vw, 20px)',
+    marginTop: 0,
+    fontSize: 'clamp(18px, 4vw, 22px)'
   },
   formulario: {
     display: 'flex',
     flexDirection: 'column',
-    gap: '15px'
+    gap: 'clamp(10px, 3vw, 15px)'
   },
   campo: {
     display: 'flex',
@@ -288,98 +295,115 @@ const styles = {
   },
   etiqueta: {
     fontWeight: 'bold',
-    color: '#333'
+    color: '#333',
+    fontSize: 'clamp(14px, 3vw, 16px)'
   },
   input: {
-    padding: '10px',
+    padding: 'clamp(8px, 2vw, 10px)',
     border: '1px solid #ddd',
     borderRadius: '5px',
-    fontSize: '16px'
+    fontSize: 'clamp(14px, 3vw, 16px)',
+    width: '100%',
+    boxSizing: 'border-box'
   },
   textarea: {
-    padding: '10px',
+    padding: 'clamp(8px, 2vw, 10px)',
     border: '1px solid #ddd',
     borderRadius: '5px',
-    fontSize: '16px',
-    resize: 'vertical'
+    fontSize: 'clamp(14px, 3vw, 16px)',
+    resize: 'vertical',
+    width: '100%',
+    boxSizing: 'border-box'
   },
   botones: {
     display: 'flex',
-    gap: '10px',
+    gap: 'clamp(8px, 2vw, 10px)',
     justifyContent: 'flex-end',
-    marginTop: '10px'
+    marginTop: 'clamp(8px, 2vw, 10px)',
+    flexWrap: 'wrap'
   },
   botonGuardar: {
     backgroundColor: '#2563eb',
     color: 'white',
     border: 'none',
-    padding: '10px 20px',
+    padding: 'clamp(8px, 2vw, 10px) clamp(15px, 3vw, 20px)',
     borderRadius: '5px',
-    cursor: 'pointer'
+    cursor: 'pointer',
+    fontSize: 'clamp(14px, 3vw, 16px)'
   },
   botonCancelar: {
     backgroundColor: '#6b7280',
     color: 'white',
     border: 'none',
-    padding: '10px 20px',
+    padding: 'clamp(8px, 2vw, 10px) clamp(15px, 3vw, 20px)',
     borderRadius: '5px',
-    cursor: 'pointer'
+    cursor: 'pointer',
+    fontSize: 'clamp(14px, 3vw, 16px)'
   },
   tablaContenedor: {
     backgroundColor: 'white',
     borderRadius: '10px',
     boxShadow: '0 2px 4px rgba(0, 0, 0, 0.1)',
-    overflow: 'hidden'
+    overflow: 'hidden',
+    overflowX: 'auto'
   },
   tabla: {
     width: '100%',
-    borderCollapse: 'collapse'
+    borderCollapse: 'collapse',
+    minWidth: '500px'
   },
   th: {
     backgroundColor: '#2563eb',
     color: 'white',
-    padding: '12px',
+    padding: 'clamp(8px, 2vw, 12px)',
     textAlign: 'left',
-    fontWeight: 'bold'
+    fontWeight: 'bold',
+    fontSize: 'clamp(12px, 3vw, 14px)',
+    whiteSpace: 'nowrap'
   },
   td: {
-    padding: '12px',
-    borderBottom: '1px solid #eee'
+    padding: 'clamp(8px, 2vw, 12px)',
+    borderBottom: '1px solid #eee',
+    fontSize: 'clamp(12px, 3vw, 14px)'
   },
   botonEditar: {
     backgroundColor: '#f59e0b',
     color: 'white',
     border: 'none',
-    padding: '5px 10px',
+    padding: 'clamp(4px, 1vw, 5px) clamp(8px, 2vw, 10px)',
     borderRadius: '3px',
     cursor: 'pointer',
-    marginRight: '5px'
+    marginRight: '5px',
+    fontSize: 'clamp(11px, 2.5vw, 12px)'
   },
   botonEliminar: {
     backgroundColor: '#dc2626',
     color: 'white',
     border: 'none',
-    padding: '5px 10px',
+    padding: 'clamp(4px, 1vw, 5px) clamp(8px, 2vw, 10px)',
     borderRadius: '3px',
-    cursor: 'pointer'
+    cursor: 'pointer',
+    fontSize: 'clamp(11px, 2.5vw, 12px)'
   },
   error: {
     backgroundColor: '#fee2e2',
     color: '#dc2626',
-    padding: '10px',
+    padding: 'clamp(8px, 2vw, 10px)',
     borderRadius: '5px',
-    marginBottom: '20px'
+    marginBottom: 'clamp(15px, 4vw, 20px)',
+    fontSize: 'clamp(12px, 3vw, 14px)'
   },
   cargando: {
     textAlign: 'center',
-    padding: '40px',
-    fontSize: '18px',
+    padding: 'clamp(30px, 8vw, 40px)',
+    fontSize: 'clamp(16px, 4vw, 18px)',
     color: '#666'
   },
   vacio: {
     textAlign: 'center',
-    padding: '40px',
-    color: '#666'
+    padding: 'clamp(30px, 8vw, 40px)',
+    color: '#666',
+    fontSize: 'clamp(14px, 3vw, 16px)'
   }
 };
 
